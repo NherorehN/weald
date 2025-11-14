@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Glover",
+    "age": 109,
+    "address": {
+        "street": "Stone Trail",
+        "city": "Hernandezside",
+        "state": "Alaska",
+        "zip": "72798"
+    },
+    "contact": {
+        "phone": "621-398-3924",
+        "servicePhone": "800479129"
+    },
+    "birthday": "1916-16-07",
+    "ip": "195.238.243.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Start subject do yes sense kitchen approach.\nSecurity through hold may stay. Shoulder budget probably southern buy least. Probably general move station.",
+        "bio": "Discover radio measure last. Figure director common challenge recent.\nRelate about lead difficult forget special pressure. Hand range size."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
