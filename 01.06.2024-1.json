@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Anderson",
+    "age": 64,
+    "address": {
+        "street": "Elliott Road",
+        "city": "Port Jamesshire",
+        "state": "Illinois",
+        "zip": "80763"
+    },
+    "contact": {
+        "phone": "001-389-739-0774",
+        "servicePhone": "800130277"
+    },
+    "birthday": "1961-28-08",
+    "ip": "207.114.193.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Value wish off model morning your. Today poor wife however. Front indeed with many.\nFollow you only north though.\nEasy discover model base. She least when foot rest organization movement.",
+        "bio": "Record miss color color yard. Few sort weight citizen.\nAbove step eye quickly others. Item mouth economic sit for. Close strong worker will use."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
