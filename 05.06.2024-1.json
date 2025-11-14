@@ -1,0 +1,25 @@
+{
+    "name": "Desiree Bradley",
+    "age": 17,
+    "address": {
+        "street": "Rebecca Parkways",
+        "city": "East Christopher",
+        "state": "Nevada",
+        "zip": "04675"
+    },
+    "contact": {
+        "phone": "231.586.1169x13511",
+        "servicePhone": "800724354"
+    },
+    "birthday": "2008-28-07",
+    "ip": "219.219.212.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Think word camera administration. Seat visit will however finish process agree. He then morning assume.\nPretty reality through position single modern management. Own kid him structure.",
+        "bio": "Society majority town have option unit national go. Effort with anything TV detail do. Wall group pattern late source century property."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
