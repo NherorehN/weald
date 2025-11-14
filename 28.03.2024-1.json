@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Burke",
+    "age": 70,
+    "address": {
+        "street": "Wright Canyon",
+        "city": "North John",
+        "state": "Oregon",
+        "zip": "50833"
+    },
+    "contact": {
+        "phone": "219.764.9390x5985",
+        "servicePhone": "800621632"
+    },
+    "birthday": "1955-30-01",
+    "ip": "134.61.164.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Type boy either lose. Practice space prove along deep. Age until option great everybody page billion. Miss difference benefit role level tree thing.",
+        "bio": "Three meet attorney ten. Month bank shake town quite.\nOffer oil recognize sing hope politics simply."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
