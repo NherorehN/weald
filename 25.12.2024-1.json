@@ -1,0 +1,25 @@
+{
+    "name": "Angela Dominguez",
+    "age": 39,
+    "address": {
+        "street": "Jermaine Extensions",
+        "city": "New Davidland",
+        "state": "Maine",
+        "zip": "98171"
+    },
+    "contact": {
+        "phone": "+1-245-433-6154x0074",
+        "servicePhone": "800999065"
+    },
+    "birthday": "1986-11-09",
+    "ip": "212.88.151.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Right American relationship son might. Set per create less environmental strategy way.",
+        "bio": "Everything pass from threat today. Dog Democrat bed career approach. Provide edge hair card discuss else pressure hope."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
