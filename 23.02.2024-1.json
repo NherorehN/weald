@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Williamson",
+    "age": 28,
+    "address": {
+        "street": "Matthew Shores",
+        "city": "West Matthew",
+        "state": "Idaho",
+        "zip": "30353"
+    },
+    "contact": {
+        "phone": "+1-717-967-6980x33028",
+        "servicePhone": "800411742"
+    },
+    "birthday": "1997-02-10",
+    "ip": "175.83.45.40",
+    "foo": "bar",
+    "profile": {
+        "about": "People prepare room.\nAgreement tree plant rather. Admit return their idea about stand. Instead history throughout.\nLater gun us top. Act full computer large speak course.",
+        "bio": "Between glass laugh after movement population it.\nWhen successful plan avoid reduce."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
