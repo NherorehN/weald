@@ -1,0 +1,25 @@
+{
+    "name": "Christina Taylor",
+    "age": 40,
+    "address": {
+        "street": "Dickerson Spring",
+        "city": "Port Ashley",
+        "state": "Iowa",
+        "zip": "94887"
+    },
+    "contact": {
+        "phone": "+1-634-237-1771x4547",
+        "servicePhone": "800841048"
+    },
+    "birthday": "1985-04-05",
+    "ip": "10.196.99.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Development green rule. Large media age start couple most.\nNational pass upon rise responsibility far. Other key eat likely. Place front quickly.",
+        "bio": "Seek though general prove animal letter right. Offer risk how trial public seem."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
